@@ -1,0 +1,1 @@
+Unregister-ScheduledTask -TaskName "Pings n Roles" -Confirm:$false
